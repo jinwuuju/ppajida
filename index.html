@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang='ko'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<title>빠지다: 탈레스</title>
+<meta name='description' content='문장 속으로 떨어지는 철학 게임. 진짜 낱말을 고르면 그 속으로 빠지고, 그 안에 다음 문장이 있다.'>
+<meta name='theme-color' content='#120D46'>
+<meta property='og:type' content='website'>
+<meta property='og:title' content='빠지다: 탈레스'>
+<meta property='og:description' content='둘 중 하나는 AI가 지어낸 거짓말. 진짜 낱말 속으로 빠져라.'>
+<meta property='og:image' content='https://jinwuuju.github.io/ppajida/og.png'>
+<meta property='og:url' content='https://jinwuuju.github.io/ppajida/'>
+<meta name='twitter:card' content='summary_large_image'>
+<link rel='icon' href='icon.svg' type='image/svg+xml'>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;900&amp;display=swap'>
+<link rel='stylesheet' href='game.css?v=04c0004a'>
+</head>
+<body>
+<canvas id='c' role='img' aria-label='문장 속으로 떨어지는 게임 화면'></canvas>
+<button id='left' class='half' type='button' aria-label='왼쪽'></button>
+<button id='right' class='half' type='button' aria-label='오른쪽'></button>
+<button id='mute' type='button' aria-label='소리 끄기'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 9v6h4l5 4V5L8 9z'/><path class='on' d='M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11'/><path class='off' d='M16.5 9.5l5 5M21.5 9.5l-5 5'/></svg></button>
+<p id='live' class='sr' aria-live='polite'></p>
+<dialog id='book' aria-label='지금까지 떨어진 문장'><div id='pages'></div><button id='shut' type='button'>닫기</button></dialog>
+<noscript>자바스크립트를 켜면 게임이 시작됩니다.</noscript>
+<script src='game.js?v=fa548199'></script>
+</body>
+</html>
